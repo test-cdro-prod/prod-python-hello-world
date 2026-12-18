@@ -11,9 +11,9 @@ jobs:
         id: register
         with:
           name: "cbpautomation/python-hello-world-docker"
-          version: "18.01.36"
-          url: "docker.io/cbpautomation/python-hello-world-docker:18.01.36"
-          digest: "sha256:3a3d1006dee79af2e30eb59d842b6b25021775ebc8081c7122952e019628a580"
+          version: "18.05.35"
+          url: "docker.io/cbpautomation/python-hello-world-docker:18.05.35"
+          digest: "sha256:219ecc624728f8594d60e7084171d6b7673df3758d7ed2d54f0d33069668f978"
           
       - name: success_valid_env_reg_artifact
         uses: cloudbees-io/register-deployed-artifact@v2
